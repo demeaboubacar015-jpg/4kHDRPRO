@@ -1,0 +1,4 @@
+opencv-python
+realesrgan
+torch
+numpy
